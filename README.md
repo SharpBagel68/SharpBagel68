@@ -1,16 +1,25 @@
-## Hi there 👋
+# Good morning, I'm SharpBagel68 🎮
 
-<!--
-**SharpBagel68/SharpBagel68** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data scientist · Playing with embedded hardware
 
-Here are some ideas to get you started:
+> Hey there! I'm a DevOps engineer who enjoys films. Coding in Lua. Automating my home lab.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Away from the keyboard
+
+- Loves photography and martial arts
+- Always up for a good book recommendation
+
+### Daily drivers
+
+- Rust & Linux, C++, Rust, Python & Flask, Haskell
+
+### Who am I
+
+- 🌱 Learning German and Croatian
+- 📍 Based in Washington, DC, USA
+
+### Languages
+
+- Native English, learning Arabic
+
+_Thanks for reading — feel free to look around._
